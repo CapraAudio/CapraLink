@@ -1,6 +1,10 @@
 {
   "name": "capralink-decky",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CapraAudio/CapraLink.git"
+  },
   "description": "CapraLink control panel for the Steam Deck Quick Access Menu",
   "type": "module",
   "scripts": {
